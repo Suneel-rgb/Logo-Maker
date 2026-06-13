@@ -1,0 +1,24 @@
+# Python virtual environment and build folders
+desktop/venv/
+desktop/build/
+desktop/dist/
+desktop/__pycache__/
+desktop/*.spec
+
+# Node modules and build output
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+.next/
+dist/
+build/
+
+# Uploads and temporary directories
+uploads/
+desktop/test_output/
+
+# IDE files and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
